@@ -11,6 +11,11 @@ echo Running data extract script...
 pushd C:\Shared\qlik\extraction_scripts
 call run_extraction.bat
 
+REM Path to your virtual environment
+set VENV_PATH=C:\Shared\qlik\extraction_scripts\venv
+
+REM Activate the virtual environment
+call "%VENV_PATH%\Scripts\activate.bat"
 
 set PYTHON_EXE=python
 
